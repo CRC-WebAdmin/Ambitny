@@ -4,6 +4,23 @@
    Cinematic photography / monochrome editorial
    ========================================================= */
 
+/* TYPOGRAPHY */
+
+@font-face {
+  font-family: "Emporo";
+  src: url("../fonts/Emporo.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.eyebrow,
+.hero-title,
+.section-heading,
+.brand-heading {
+  font-family: "Emporo", sans-serif;
+}
+
 :root {
   --black: #080808;
   --dark: #101010;
