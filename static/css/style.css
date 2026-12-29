@@ -419,14 +419,14 @@ button {
 
 .philosophy-section {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  min-height: 700px;
+  grid-template-columns: 0.9fr 1.1fr;
+  min-height: 750px;
   background: var(--black);
 }
 
 .philosophy-image {
   position: relative;
-  min-height: 600px;
+  min-height: 650px;
   background:
     linear-gradient(0deg, rgba(0, 0, 0, 0.65), transparent 55%),
     url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1400&q=85")
@@ -447,7 +447,7 @@ button {
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding: 100px clamp(35px, 7vw, 110px);
+  padding: 100px clamp(35px, 6vw, 90px);
 }
 
 .philosophy-copy .eyebrow {
@@ -456,8 +456,9 @@ button {
 
 .philosophy-copy h2 {
   font-family: var(--font-display);
-  font-size: clamp(55px, 7vw, 100px);
-  line-height: 0.88;
+  font-size: clamp(45px, 5.2vw, 76px);
+  line-height: 0.95;
+  letter-spacing: -1px;
 }
 
 .philosophy-copy h2 span {
@@ -465,11 +466,19 @@ button {
 }
 
 .philosophy-copy > p:not(.eyebrow) {
-  max-width: 420px;
+  max-width: 470px;
   margin: 35px 0;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--light-grey);
   line-height: 2;
+}
+
+.philosophy-statement {
+  margin-bottom: 35px;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.5vw, 32px);
+  line-height: 1.15;
+  letter-spacing: 0.5px;
 }
 
 /* CREATOR NOTES */
