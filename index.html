@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#101010" />
+    <meta name="theme-color" content="#080808" />
 
     <title>AMBITNY — Built for What Comes Next</title>
     <meta
       name="description"
-      content="AMBITNY is a clothing and lifestyle brand for those who refuse to settle. Built on ambition, growth, and becoming."
+      content="AMBITNY is an independent clothing and lifestyle brand built around ambition, identity, and the ongoing pursuit of becoming."
     />
 
     <link rel="stylesheet" href="static/css/style.css" />
@@ -25,21 +25,23 @@
         />
       </a>
 
-      <nav class="main-nav" id="main-nav">
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <a href="#collection">Collection</a>
         <a href="templates/philosophy.html">Philosophy</a>
         <a href="templates/journal.html">Journal</a>
         <a href="templates/about.html">Our Story</a>
       </nav>
 
-      <a href="templates/contact.html" class="nav-contact"
-        >Get in touch <span>↗</span></a
-      >
+      <a href="templates/contact.html" class="nav-contact">
+        Get in touch <span>↗</span>
+      </a>
 
       <button
         class="menu-toggle"
         id="menu-toggle"
-        aria-label="Toggle navigation"
+        type="button"
+        aria-label="Open navigation"
+        aria-controls="main-nav"
         aria-expanded="false"
       >
         <span></span>
@@ -60,9 +62,8 @@
           </h1>
 
           <p class="hero-description">
-            Stop waiting for the perfect opportunity. Start becoming the person
-            you've always imagined yourself to be.
-            <br>Become AMBITNY.</br>
+            The pursuit doesn't wait for permission.
+            <span class="hero-invitation">Become AMBITNY.</span>
           </p>
 
           <a href="#collection" class="text-link">
@@ -80,7 +81,7 @@
 
           <div class="hero-image-caption">
             <span>AMBITNY®</span>
-            <span>NEVER SETTLE FOR THE VERSION OF YOU THAT'S COMFORTABLE.</span>
+            <span>BUILT FOR WHAT COMES NEXT.</span>
           </div>
 
           <div class="hero-side-label">BUILT ON AMBITION — EST. 2026</div>
@@ -97,9 +98,9 @@
         </h2>
 
         <p>
-          AMBITNY is for the ones chasing something more. The ones willing to
-          take the risk, embrace the uncertainty, and become someone they once
-          only imagined.
+          AMBITNY represents the pursuit of becoming. Not a destination. Not a
+          finished version of yourself. Just the belief that where you are today
+          doesn't have to define where you go next.
         </p>
       </section>
 
@@ -112,8 +113,8 @@
           </div>
 
           <p class="section-description">
-            What you wear should mean something. More than a logo. More than a
-            label.
+            More than a logo. More than a label. Clothing with an identity
+            behind it.
           </p>
         </div>
 
@@ -122,9 +123,10 @@
             <div class="collection-image collection-image-one">
               <span class="image-number">001</span>
             </div>
+
             <div class="collection-card-info">
               <h3>THE EVERYDAY PURSUIT</h3>
-              <span>EXPLORE THE COLLECTION ↗</span>
+              <span>COLLECTION 001 — IN DEVELOPMENT</span>
             </div>
           </article>
 
@@ -132,9 +134,10 @@
             <div class="collection-image collection-image-two">
               <span class="image-number">002</span>
             </div>
+
             <div class="collection-card-info">
               <h3>BUILT DIFFERENT</h3>
-              <span>COMING SOON</span>
+              <span>FUTURE RELEASE</span>
             </div>
           </article>
         </div>
@@ -156,9 +159,9 @@
           </h2>
 
           <p>
-            It's about having the courage to begin. To keep going when things
-            get difficult. To become better, not because someone expects it, but
-            because you know there's more within you.
+            It's about the pursuit. The decisions nobody sees. The uncertainty
+            that comes with beginning. Being proud of how far you've come while
+            remaining open to everything you could become.
           </p>
 
           <a href="templates/philosophy.html" class="text-link">
@@ -181,15 +184,17 @@
         </div>
 
         <div class="creator-note">
-          <span class="note-label">CREATOR NOTE — 001</span>
+          <span class="note-label">A NOTE FROM THE FOUNDER — 001</span>
 
           <blockquote>
-            "You don't have to have it all figured out to take the first step."
+            I don't know exactly where this is going. But I know I don't want to
+            look back and wonder what would have happened if I'd tried.
           </blockquote>
 
           <p>
-            A reminder that the beginning doesn't have to be perfect. It just
-            has to happen.
+            AMBITNY is being built in real time. These notes are part of that
+            process — what I'm learning, questioning, and figuring out along the
+            way.
           </p>
         </div>
       </section>
@@ -211,7 +216,7 @@
 
       <p>BUILT ON AMBITION. DRIVEN BY BECOMING.</p>
 
-      <span class="copyright">© 2026 AMBITNY. ALL RIGHTS RESERVED.</span>
+      <span class="copyright"> © 2026 AMBITNY. ALL RIGHTS RESERVED. </span>
     </footer>
   </body>
 </html>
