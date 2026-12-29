@@ -954,3 +954,8 @@ body.menu-open {
     animation: none;
   }
 }
+
+/* TEST */
+.eyebrow {
+  font-family: "Emporo" !important;
+}
